@@ -1,0 +1,41 @@
+{
+  "total_count": 4,
+  "results": [
+    {
+      "date_heure": "2026-08-20T00:00:00+00:00",
+      "consommation": 38540,
+      "prevision_j": 38200,
+      "prevision_j1": 38200,
+      "nucleaire": 40123,
+      "eolien": 5210,
+      "taux_co2": 18
+    },
+    {
+      "date_heure": "2026-08-20T00:15:00+00:00",
+      "consommation": 38100,
+      "prevision_j": 38300,
+      "prevision_j1": 38400,
+      "nucleaire": 39980,
+      "eolien": 5300,
+      "taux_co2": 18
+    },
+    {
+      "date_heure": "2026-08-20T00:30:00+00:00",
+      "consommation": 37900,
+      "prevision_j": null,
+      "prevision_j1": 38000,
+      "nucleaire": 39850,
+      "eolien": 5400,
+      "taux_co2": 17
+    },
+    {
+      "date_heure": "2026-08-20T00:45:00+00:00",
+      "consommation": 37600,
+      "prevision_j": 37800,
+      "prevision_j1": 37900,
+      "nucleaire": 39720,
+      "eolien": 5500,
+      "taux_co2": 17
+    }
+  ]
+}

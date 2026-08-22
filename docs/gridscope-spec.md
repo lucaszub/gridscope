@@ -1,4 +1,4 @@
-# GridScope — Spécification produit et technique
+# x
 
 **Statut :** Draft v0.1
 

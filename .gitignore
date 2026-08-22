@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.env
+.env.*
+!.env.example
+
+# Local data lake: generated data is never committed.
+data/raw/*
+!data/raw/.gitkeep
+data/curated/*
+!data/curated/.gitkeep
+data/published/*
+!data/published/.gitkeep
+
+# Local DuckDB database and side files.
+data/*.duckdb
+data/*.duckdb.*
+.duckdb/
