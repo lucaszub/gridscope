@@ -1,0 +1,38 @@
+[
+  {
+    "name": "event_time_utc",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Instant de mesure normalisé en UTC."
+  },
+  {
+    "name": "event_time_local",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Instant source associé au fuseau Europe/Paris dans les métadonnées Parquet."
+  },
+  {
+    "name": "actual_consumption_mw",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Consommation observée en MW."
+  },
+  {
+    "name": "forecast_consumption_mw",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Prévision de consommation J en MW."
+  },
+  {
+    "name": "source",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Identifiant lisible de la source."
+  },
+  {
+    "name": "ingested_at_utc",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Instant UTC de récupération de la réponse source."
+  }
+]

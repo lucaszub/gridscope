@@ -1,0 +1,32 @@
+[
+  {
+    "name": "dataset_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Identifiant du dataset ODRÉ."
+  },
+  {
+    "name": "requested_date_utc",
+    "type": "DATE",
+    "mode": "NULLABLE",
+    "description": "Journée UTC demandée au pipeline."
+  },
+  {
+    "name": "ingested_at_utc",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Instant UTC de récupération de la page source."
+  },
+  {
+    "name": "page_sha256",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Checksum SHA-256 du fichier JSON source archivé."
+  },
+  {
+    "name": "record",
+    "type": "JSON",
+    "mode": "NULLABLE",
+    "description": "Objet source ODRÉ complet, sans projection de colonnes."
+  }
+]
